@@ -157,13 +157,6 @@ Beyond code, we evaluate:
 
 ---
 
-## ❓ Questions?
-
-- **Email:** akash.virdhe@cadmech.co.in
-- **Response time:** Within 24 hours on business days
-
----
-
 ## ⏰ Deadline
 
 **5 days** from the date you received the assessment email.  
