@@ -159,7 +159,7 @@ Beyond code, we evaluate:
 
 ## ❓ Questions?
 
-- **Email:** mktg@cadmech.co.in / akash.virdhe@cadmech.co.in
+- **Email:** akash.virdhe@cadmech.co.in
 - **Response time:** Within 24 hours on business days
 
 ---
